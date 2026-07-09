@@ -12,4 +12,6 @@ urlpatterns = [
     path('tesis/create/', views.TesisCreateView.as_view(), name='tesis_create'), # Crear
     path('tesis/edit/<int:pk>/', views.TesisUpdateView.as_view(), name='tesis_edit'), # Editar
     path('tesis/delete/<int:pk>/', views.TesisDeleteView.as_view(), name='tesis_delete'), # Eliminar
+    # --- RUTA API IA ---
+    path('api/analyze-pdf/', views.analyze_pdf_view, name='analyze_pdf'),
 ]
