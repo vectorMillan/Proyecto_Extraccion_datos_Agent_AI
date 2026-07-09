@@ -103,7 +103,7 @@ def find_best_matching_program(program_text):
 
 def analyze_text_with_ollama(text_content):
     """
-    Envía el texto extraído a Ollama (Llama3) y solicita una salida en formato JSON
+    Envía el texto extraído a Ollama (gemma3:4b) y solicita una salida en formato JSON
     con los metadatos de la tesis.
     """
     url = "http://localhost:11434/api/generate"
